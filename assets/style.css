@@ -242,3 +242,7 @@ td:first-child{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-n
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media (max-width: 360px) {
+  .facts { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
+}
